@@ -1,0 +1,1 @@
+sudo -u www-data sed -i 's/password_here/vagrant/' /srv/www/wordpress/wp-config.php
